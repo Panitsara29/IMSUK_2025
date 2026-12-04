@@ -143,7 +143,7 @@ IMSUK พัฒนาด้วย Django และ Docker Compose เพื่�
 #### ขั้นตอนที่ 1: โคลน Repository
 
 ```bash
-git clone https://github.com/Panitsara29/DSI202_2025.git
+git clone https://github.com/Panitsara29/IMSUK_2025.git
 ```
 
 ---
@@ -151,7 +151,7 @@ git clone https://github.com/Panitsara29/DSI202_2025.git
 #### ขั้นตอนที่ 2: เข้าสู่ไดเรกทอรีโปรเจกต์
 
 ```bash
-cd DSI202_2025
+cd IMSUK_2025
 ```
 
 ---
